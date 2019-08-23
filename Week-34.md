@@ -5,7 +5,7 @@
 
 ### Overall comments:
 
-Pretty satisfied with the outcome. I learned quite a lot of new stuff, and even learned more about old stuff. I learned how to proplery use equals() to do proper JUnit testing.
+Pretty satisfied with the outcome. I learned quite a lot of new stuff, and even learned more about old stuff. I learned how to properly use equals() to do actual JUnit testing.
 
 
 ## Monday 19th (Set up):
