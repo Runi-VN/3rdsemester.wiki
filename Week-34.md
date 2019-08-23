@@ -1,5 +1,3 @@
-# Excercises for Week 34
-
 #### Questions
 1. How far you got with a solution
 2. Where the solution to each exercise can be found in your commit
