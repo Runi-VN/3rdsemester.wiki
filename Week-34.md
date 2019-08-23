@@ -31,9 +31,9 @@ Exercises:
 
 1. I think I finished it all.
 2. As follows:
-    - [Plain-JPA-And-Facades-With-NetBeans](/https://github.com/Runi-VN/3rdsemester/tree/master/Week34/20-tuesday/Plain-JPA-And-Facades-With-NetBeans)
+    - [Plain-JPA-And-Facades-With-NetBeans](/https://github.com/Runi-VN/3rdsemester/tree/master/Week34/20-tuesday/Plain-JPA-And-Facades-With-NetBeans)*
     - [Point](https://github.com/Runi-VN/3rdsemester/tree/master/Week34/20-tuesday/point) (Intro pt. 1)
-    - [Ex-2](https://github.com/Runi-VN/3rdsemester/tree/master/Week34/20-tuesday/ex-2) (Intro pt. 2)
+    - [Ex-2](https://github.com/Runi-VN/3rdsemester/tree/master/Week34/20-tuesday/ex-2) (Intro pt. 2)**
 
 3. As follows:  
 - [x] Redegøre for ORM frameworks generelt og deres pros/cons
@@ -44,8 +44,8 @@ Exercises:
 - [ ] Demonstrere Insert og Select
     - We have not had any exercises using **INSERT**. (Although we used *PERSIST*)
 
-`Plain-JPA-And-Facades-With-NetBeans` was made in class and therefore does not have all the tasks listed in the document, nor does it appear to be about *book entities*; we were allowed to skip these and continue with the daily exercise.  
-`Ex-2` contains my changes until the exercise ended; for your sake, read wednesdays `ex-2_rest` which is basically the same, just with REST, JPA, JUnit etc added.
+*`Plain-JPA-And-Facades-With-NetBeans` was made in class and therefore does not have all the tasks listed in the document, nor does it appear to be about *book entities*; we were allowed to skip these and continue with the daily exercise.  
+**`Ex-2` contains my changes until the exercise ended; for your sake, read wednesdays `ex-2_rest` which is basically the same, just with REST, JPA, JUnit etc added.
 
 ## Wednesday 21st
 Exercises:  
