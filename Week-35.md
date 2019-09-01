@@ -45,6 +45,6 @@ Exercises:
 
 1. I think I finished it all. 
 2. As follows:
-    - [exercise-notes.md](https://github.com/Runi-VN/3rdsemester/tree/master/Week35/30-friday)
+    - [exercise-notes.md](https://github.com/Runi-VN/3rdsemester/blob/master/Week35/30-friday/exercise-notes.md)
     - Deployment: https://runivn.dk  
     - Deployment: https://www.runivn.dk/
