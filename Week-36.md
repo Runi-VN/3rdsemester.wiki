@@ -10,7 +10,8 @@ Travis CI for monday + tuesday assignment: [![Build Status](https://travis-ci.or
 
 Project was moved to an external directory, it contains both monday tasks (setting up) and tuesday tasks (testing REST endpoints w/ RestAssured)
 
-Find the new repository here: https://github.com/Runi-VN/REST_endpoints
+Find the new repository here: https://github.com/Runi-VN/REST_endpoints  
+Deployment: https://runivn.dk/devops/
 
 # Wednesday 4th
 
