@@ -1,7 +1,7 @@
 # Week in review
 I am not satisfied with this week at all.
 
-I have had to work besides school for 20+ hours, meaning I have effectively lost 2 study days.
+I have had to work besides school for 20+ hours, meaning I have effectively lost 2+ study days.
 
 Combining this with an *overload* of poorly written assignments in a completely new field is a recipe for disaster.
 
