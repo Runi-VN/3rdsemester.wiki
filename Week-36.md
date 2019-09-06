@@ -39,7 +39,7 @@ These tasks were not finished until friday.
 
 - Finally fixed my REST-endpoint bug and could start working. Finished tuesday, started wednesday and  thursday exercises.
 - exhaused
-- finished `Using map and filter to create dynamic table-rows` in one way, but found the requirement of a html-string. task is essentially completed, but not 100%  
+- ~~finished `Using map and filter to create dynamic table-rows` in one way, but found the requirement of a html-string. task is essentially completed, but not 100%~~ fixed, commit: [dacadc483f](https://github.com/Runi-VN/3rdsemester/commit/dacadc483f8167bf8580946902ddd5ef9bd1b7eb)
 - the fetch assignment just returns json, not a table, as I am limited on time.
 
 
