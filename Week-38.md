@@ -1,4 +1,4 @@
-This week were really overwhelming.
+This week was really overwhelming.
 
 Tuesday is done. https://github.com/Runi-VN/3rdsemester/tree/master/Week38/17-tuesday/JPARelations  
 Wednesday & thursday are 90-95% done.  https://github.com/Runi-VN/3rdsemester/tree/master/Week38/18%2619-wednesday%26thursday/REST_JAX_RS  
