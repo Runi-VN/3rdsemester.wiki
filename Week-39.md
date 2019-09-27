@@ -4,7 +4,7 @@ This week went OK. I were a bit stuck at places, and were a bit behind on my wed
 This week I have been attending the B class instead of A (you know why). I believe this to be a good decision until we have found a solution, or the situation has changed for the better.
 
 During **friday** I had *a lot* of issues with git submodules, where all my code is essentially stored in a local branch-module instead of being pushed. It is very hard to move the code out of the submodule, so I had to essentially re-create my entire friday sub-repository.  
-I think I managed to fix it all, so that the repository is clean, but do notice that I have a backup branch and several fix-commits to look through.
+I think I managed to fix it all, so that the repository is clean, but do notice that I have a [backup branch](https://github.com/Runi-VN/3rdsemester/tree/testFixMaster) and several fix-commits to look through.
 
 ## Status
 
