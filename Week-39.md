@@ -9,7 +9,7 @@ I think I managed to fix it all, so that the repository is clean, but do notice 
 ## Status
 
 <ins>Each subdirectory should have its own (if relevant) readme.</ins>  
-Every task is done except for ones marked not. In particular:
+Every mandatory task is done except for ones marked not. In particular:
 - 2\) CORS with Java and Jax-rs for a “real” project
   - This task is identical to task 1 and the javascript part is identical to a task in the friday assignment.
     - No thanks.
