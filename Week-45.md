@@ -23,3 +23,11 @@ https://github.com/Runi-VN/3rdsemester/tree/master/Week45
 - Answer
 >What will a client (Single Page WEB, Mobile App, etc.) have to do in order to use this API
 - Answer
+
+##### Answer these questions before you continue:
+>Did this logout involve the server
+- Answer
+>Is the token (if kept somewhere, still valid?)
+- Answer
+>If your  answer to the question above was yes, is this a problem?, and if, how could it have been solved?
+- Answer
