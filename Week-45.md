@@ -2,7 +2,13 @@
 https://github.com/Runi-VN/3rdsemester/tree/master/Week45
 
 ## Status
-- TBD
+
+#### Thursday
+- I was not really satisfied with my results in SequentialPinger (assignment 1).
+  - First results were ~30 seconds, changing to `ExecutorService` brought it down to ~22 seconds.
+  - The console printing stops every time it reaches the erroneous domain `http://sjsu.edu/`, and then at the final second prints everything out.  
+
+I would like to know if this is the correct behavior.
 
 ## This week in review
 - TBD
