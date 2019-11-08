@@ -16,6 +16,10 @@ I would like to know if this is the correct behavior.
 08-Nov-2019 SEVERE (...)java.io.IOException: Server returned HTTP response code: 418 for URL: https://api.binance.com/api/v3/avgPrice?symbol=ADATUSD
 ```  
 Looking at [the Binance API documentation](https://github.com/binance-exchange/binance-official-api-docs/blob/master/rest-api.md#http-return-codes) I was banned after sending too many requests. 🤦‍♂ 
+
+Anyways, this is the result - it updates from state every 5 seconds.  
+![](https://i.imgur.com/9ImtYaw.gif)  
+
 ## This week in review
 - TBD
 
