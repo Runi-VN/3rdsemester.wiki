@@ -25,6 +25,13 @@ Looking at [the Binance API documentation](https://github.com/binance-exchange/b
 Anyways, this is the result - it updates from state every 5 seconds.  
 ![](https://i.imgur.com/9ImtYaw.gif)  
 
+#### Friday
+- Implemented all <ins>but</ins> the following:
+  - editBook (90% done, some issues with state and rendering)
+  - (simulated) login functionality
+  - Task 15
+  - Task 16
+
 ## This week in review
 - TBD
 
